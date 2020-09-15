@@ -2,7 +2,7 @@
 
     |Category       | Name           |Version       |                   |EOL date           |
     |:--------------|:---------------|-------------:|:------------------|:------------------|
-    | java          | AdoptOpenJDK   |        8u192 | --                |                   |
+    | java          | AdoptOpenJDK   |        8u192 | --                |[At Least May 2026](https://adoptopenjdk.net/support.html)                   |
     | tomcat        | tomcat         |       9.0.27 | web               |                   |
     |               | commons-daemon |        1.1.0 | --                |                   |
     | activemq      | activemq       |       5.15.8 | --                |                   |
