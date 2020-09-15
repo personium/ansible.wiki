@@ -6,7 +6,7 @@
     | tomcat        | tomcat         |       9.0.27 | web               |[No description](https://tomcat.apache.org/whichversion.html)                   |
     |               | commons-daemon |        1.1.0 | --                |                   |
     | activemq      | activemq       |       5.15.8 | --                |                   |
-    | nginx         | nginx          |       1.14.2 | proxy             |                   |
+    | nginx         | nginx          |       1.14.2 | proxy             |[Every April Stable version released](https://nginx.org/en/download.html)                   |
     |               | Headers More   |         0.33 | --                |                   |
     | logback       | logback        |        1.2.3 | --                |                   |
     |               | slf4j          |        1.6.4 | --                |                   |
